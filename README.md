@@ -1,1 +1,1 @@
-# Taller_Modelacion_Botana_UDENAR
+¿Cómo cambiaría la distribución espacial y la duración diaria de la sombra proyectada sobre una pradera de pasto kikuyo (Cenchrus clandestinus) en el lote silvopastoril de la Granja Experimental Botana, al comparar la arquitectura actual de los árboles de aliso (Alnus acuminata) frente a un escenario de manejo con poda de copas?
